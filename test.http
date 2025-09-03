@@ -1,0 +1,9 @@
+
+GET http://localhost:5500/api/v1/users
+Content-Type: application/json
+
+{
+  "email": "alexosel@gmail.com",
+  "password": "testpassword"
+}
+
